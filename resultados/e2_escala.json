@@ -1,0 +1,1121 @@
+[
+ {
+  "n_novos": 10,
+  "kits_total": 20,
+  "intervalo_s": 60,
+  "kits": [
+   {
+    "serial": "E2N10X0001",
+    "acs_registro_s": 2.752110004425049,
+    "zabbix_host_s": 7.0434629917144775,
+    "primeiro_dado_s": 11.671172380447388
+   },
+   {
+    "serial": "E2N10X0002",
+    "acs_registro_s": 0.6160650253295898,
+    "zabbix_host_s": 1.6586179733276367,
+    "primeiro_dado_s": 11.670992136001587
+   },
+   {
+    "serial": "E2N10X0003",
+    "acs_registro_s": 2.47102952003479,
+    "zabbix_host_s": 6.82097864151001,
+    "primeiro_dado_s": 11.671063423156738
+   },
+   {
+    "serial": "E2N10X0004",
+    "acs_registro_s": 2.492980480194092,
+    "zabbix_host_s": 6.930484771728516,
+    "primeiro_dado_s": 11.671029090881348
+   },
+   {
+    "serial": "E2N10X0005",
+    "acs_registro_s": 0.884925127029419,
+    "zabbix_host_s": 1.8894286155700684,
+    "primeiro_dado_s": 11.670881986618042
+   },
+   {
+    "serial": "E2N10X0006",
+    "acs_registro_s": 0.333895206451416,
+    "zabbix_host_s": 1.547581672668457,
+    "primeiro_dado_s": 11.670807123184204
+   },
+   {
+    "serial": "E2N10X0007",
+    "acs_registro_s": 1.8758161067962646,
+    "zabbix_host_s": 6.712541341781616,
+    "primeiro_dado_s": 11.670833349227905
+   },
+   {
+    "serial": "E2N10X0008",
+    "acs_registro_s": 0.056774139404296875,
+    "zabbix_host_s": 1.4328935146331787,
+    "primeiro_dado_s": 11.670669555664062
+   },
+   {
+    "serial": "E2N10X0009",
+    "acs_registro_s": 1.849747896194458,
+    "zabbix_host_s": 6.602960824966431,
+    "primeiro_dado_s": 11.670725107192993
+   },
+   {
+    "serial": "E2N10X0010",
+    "acs_registro_s": 0.733691930770874,
+    "zabbix_host_s": 1.770765781402588,
+    "primeiro_dado_s": 11.670633792877197
+   }
+  ],
+  "docker_stats": {
+   "fwa-grafana-1": {
+    "cpu": "0.23%",
+    "mem": "140.2MiB / 15.46GiB"
+   },
+   "fwa-renderer-1": {
+    "cpu": "0.01%",
+    "mem": "13.04MiB / 15.46GiB"
+   },
+   "fwa-fwa-monitor-1": {
+    "cpu": "0.32%",
+    "mem": "7.699MiB / 15.46GiB"
+   },
+   "fwa-zabbix-server-1": {
+    "cpu": "0.23%",
+    "mem": "25.5MiB / 15.46GiB"
+   },
+   "fwa-zabbix-web-1": {
+    "cpu": "0.00%",
+    "mem": "29.88MiB / 15.46GiB"
+   },
+   "fwa-postgres-1": {
+    "cpu": "0.16%",
+    "mem": "88.44MiB / 15.46GiB"
+   },
+   "fwa-fwa-sim-1": {
+    "cpu": "0.00%",
+    "mem": "11.3MiB / 15.46GiB"
+   },
+   "fwa-genieacs-cwmp-1": {
+    "cpu": "0.00%",
+    "mem": "550.3MiB / 15.46GiB"
+   },
+   "fwa-genieacs-nbi-1": {
+    "cpu": "0.54%",
+    "mem": "281.4MiB / 15.46GiB"
+   },
+   "fwa-genieacs-ui-1": {
+    "cpu": "0.00%",
+    "mem": "206.2MiB / 15.46GiB"
+   },
+   "fwa-mongo-1": {
+    "cpu": "1.58%",
+    "mem": "90.33MiB / 15.46GiB"
+   }
+  }
+ },
+ {
+  "n_novos": 50,
+  "kits_total": 70,
+  "intervalo_s": 60,
+  "kits": [
+   {
+    "serial": "E2N50X0001",
+    "acs_registro_s": 1.1041653156280518,
+    "zabbix_host_s": 6.006442308425903,
+    "primeiro_dado_s": 16.49645972251892
+   },
+   {
+    "serial": "E2N50X0002",
+    "acs_registro_s": 2.92610764503479,
+    "zabbix_host_s": 9.974572896957397,
+    "primeiro_dado_s": 16.496915578842163
+   },
+   {
+    "serial": "E2N50X0003",
+    "acs_registro_s": 1.5420708656311035,
+    "zabbix_host_s": 7.307848930358887,
+    "primeiro_dado_s": 16.49653649330139
+   },
+   {
+    "serial": "E2N50X0004",
+    "acs_registro_s": 0.7980375289916992,
+    "zabbix_host_s": 5.532711982727051,
+    "primeiro_dado_s": 16.49627161026001
+   },
+   {
+    "serial": "E2N50X0005",
+    "acs_registro_s": 0.7070045471191406,
+    "zabbix_host_s": 5.071286916732788,
+    "primeiro_dado_s": 16.496169805526733
+   },
+   {
+    "serial": "E2N50X0006",
+    "acs_registro_s": 1.7219829559326172,
+    "zabbix_host_s": 7.5521533489227295,
+    "primeiro_dado_s": 16.496479034423828
+   },
+   {
+    "serial": "E2N50X0007",
+    "acs_registro_s": 2.0569610595703125,
+    "zabbix_host_s": 8.368191242218018,
+    "primeiro_dado_s": 16.496561527252197
+   },
+   {
+    "serial": "E2N50X0008",
+    "acs_registro_s": 2.854898691177368,
+    "zabbix_host_s": 9.859203100204468,
+    "primeiro_dado_s": 16.496691465377808
+   },
+   {
+    "serial": "E2N50X0009",
+    "acs_registro_s": 1.8718538284301758,
+    "zabbix_host_s": 8.014969825744629,
+    "primeiro_dado_s": 16.496408939361572
+   },
+   {
+    "serial": "E2N50X0010",
+    "acs_registro_s": 0.7198305130004883,
+    "zabbix_host_s": 5.193922996520996,
+    "primeiro_dado_s": 16.496018886566162
+   },
+   {
+    "serial": "E2N50X0011",
+    "acs_registro_s": 2.5887882709503174,
+    "zabbix_host_s": 9.2724130153656,
+    "primeiro_dado_s": 16.496509790420532
+   },
+   {
+    "serial": "E2N50X0012",
+    "acs_registro_s": 2.5837674140930176,
+    "zabbix_host_s": 9.153982162475586,
+    "primeiro_dado_s": 16.496474266052246
+   },
+   {
+    "serial": "E2N50X0013",
+    "acs_registro_s": 1.0927464962005615,
+    "zabbix_host_s": 5.88692307472229,
+    "primeiro_dado_s": 16.496026277542114
+   },
+   {
+    "serial": "E2N50X0014",
+    "acs_registro_s": 1.9716644287109375,
+    "zabbix_host_s": 8.25300931930542,
+    "primeiro_dado_s": 16.49625039100647
+   },
+   {
+    "serial": "E2N50X0015",
+    "acs_registro_s": 0.19054007530212402,
+    "zabbix_host_s": 4.613117456436157,
+    "primeiro_dado_s": 16.495639085769653
+   },
+   {
+    "serial": "E2N50X0016",
+    "acs_registro_s": 1.8615140914916992,
+    "zabbix_host_s": 7.89821457862854,
+    "primeiro_dado_s": 16.49605417251587
+   },
+   {
+    "serial": "E2N50X0017",
+    "acs_registro_s": 1.7414584159851074,
+    "zabbix_host_s": 7.6656334400177,
+    "primeiro_dado_s": 16.495969533920288
+   },
+   {
+    "serial": "E2N50X0018",
+    "acs_registro_s": 0.49143457412719727,
+    "zabbix_host_s": 4.839594125747681,
+    "primeiro_dado_s": 16.495563983917236
+   },
+   {
+    "serial": "E2N50X0019",
+    "acs_registro_s": 2.1313934326171875,
+    "zabbix_host_s": 8.702015399932861,
+    "primeiro_dado_s": 16.496042013168335
+   },
+   {
+    "serial": "E2N50X0020",
+    "acs_registro_s": 1.911350965499878,
+    "zabbix_host_s": 8.132500410079956,
+    "primeiro_dado_s": 16.49592137336731
+   },
+   {
+    "serial": "E2N50X0021",
+    "acs_registro_s": 1.2423200607299805,
+    "zabbix_host_s": 6.4726598262786865,
+    "primeiro_dado_s": 16.495675325393677
+   },
+   {
+    "serial": "E2N50X0022",
+    "acs_registro_s": 0.6732800006866455,
+    "zabbix_host_s": 4.954277515411377,
+    "primeiro_dado_s": 16.49542498588562
+   },
+   {
+    "serial": "E2N50X0023",
+    "acs_registro_s": 0.08524250984191895,
+    "zabbix_host_s": 4.385315418243408,
+    "primeiro_dado_s": 16.49531364440918
+   },
+   {
+    "serial": "E2N50X0024",
+    "acs_registro_s": 1.2372233867645264,
+    "zabbix_host_s": 6.3604960441589355,
+    "primeiro_dado_s": 16.49556303024292
+   },
+   {
+    "serial": "E2N50X0025",
+    "acs_registro_s": 2.185178279876709,
+    "zabbix_host_s": 8.815327644348145,
+    "primeiro_dado_s": 16.49584126472473
+   },
+   {
+    "serial": "E2N50X0026",
+    "acs_registro_s": 2.8291444778442383,
+    "zabbix_host_s": 9.742878198623657,
+    "primeiro_dado_s": 16.49592161178589
+   },
+   {
+    "serial": "E2N50X0027",
+    "acs_registro_s": 1.520106315612793,
+    "zabbix_host_s": 7.188599586486816,
+    "primeiro_dado_s": 16.495556831359863
+   },
+   {
+    "serial": "E2N50X0028",
+    "acs_registro_s": 2.0970683097839355,
+    "zabbix_host_s": 8.47758436203003,
+    "primeiro_dado_s": 16.495685815811157
+   },
+   {
+    "serial": "E2N50X0029",
+    "acs_registro_s": 2.786025285720825,
+    "zabbix_host_s": 9.622926712036133,
+    "primeiro_dado_s": 16.495789527893066
+   },
+   {
+    "serial": "E2N50X0030",
+    "acs_registro_s": 1.4589872360229492,
+    "zabbix_host_s": 6.701410531997681,
+    "primeiro_dado_s": 16.49537181854248
+   },
+   {
+    "serial": "E2N50X0031",
+    "acs_registro_s": 0.9969630241394043,
+    "zabbix_host_s": 5.645394325256348,
+    "primeiro_dado_s": 16.49521231651306
+   },
+   {
+    "serial": "E2N50X0032",
+    "acs_registro_s": 0.005939483642578125,
+    "zabbix_host_s": 4.271206617355347,
+    "primeiro_dado_s": 16.494993686676025
+   },
+   {
+    "serial": "E2N50X0033",
+    "acs_registro_s": 0.7359161376953125,
+    "zabbix_host_s": 5.307010173797607,
+    "primeiro_dado_s": 16.49511981010437
+   },
+   {
+    "serial": "E2N50X0034",
+    "acs_registro_s": 0.11989545822143555,
+    "zabbix_host_s": 4.4975807666778564,
+    "primeiro_dado_s": 16.494980335235596
+   },
+   {
+    "serial": "E2N50X0035",
+    "acs_registro_s": 2.1218607425689697,
+    "zabbix_host_s": 8.58942437171936,
+    "primeiro_dado_s": 16.495494842529297
+   },
+   {
+    "serial": "E2N50X0036",
+    "acs_registro_s": 2.184826612472534,
+    "zabbix_host_s": 8.92734146118164,
+    "primeiro_dado_s": 16.495504140853882
+   },
+   {
+    "serial": "E2N50X0037",
+    "acs_registro_s": 1.1148028373718262,
+    "zabbix_host_s": 6.121440887451172,
+    "primeiro_dado_s": 16.495112895965576
+   },
+   {
+    "serial": "E2N50X0038",
+    "acs_registro_s": 1.5577831268310547,
+    "zabbix_host_s": 7.427166938781738,
+    "primeiro_dado_s": 16.495263814926147
+   },
+   {
+    "serial": "E2N50X0039",
+    "acs_registro_s": 2.6807496547698975,
+    "zabbix_host_s": 9.388771057128906,
+    "primeiro_dado_s": 16.495485544204712
+   },
+   {
+    "serial": "E2N50X0040",
+    "acs_registro_s": 0.7497282028198242,
+    "zabbix_host_s": 5.4194700717926025,
+    "primeiro_dado_s": 16.49494767189026
+   },
+   {
+    "serial": "E2N50X0041",
+    "acs_registro_s": 1.8087096214294434,
+    "zabbix_host_s": 7.77872633934021,
+    "primeiro_dado_s": 16.495234966278076
+   },
+   {
+    "serial": "E2N50X0042",
+    "acs_registro_s": 2.72668719291687,
+    "zabbix_host_s": 9.505547523498535,
+    "primeiro_dado_s": 16.495437622070312
+   },
+   {
+    "serial": "E2N50X0043",
+    "acs_registro_s": 1.2226393222808838,
+    "zabbix_host_s": 6.2439727783203125,
+    "primeiro_dado_s": 16.494963884353638
+   },
+   {
+    "serial": "E2N50X0044",
+    "acs_registro_s": 1.480607271194458,
+    "zabbix_host_s": 6.817724227905273,
+    "primeiro_dado_s": 16.49501132965088
+   },
+   {
+    "serial": "E2N50X0045",
+    "acs_registro_s": 1.0795857906341553,
+    "zabbix_host_s": 5.761415004730225,
+    "primeiro_dado_s": 16.494850397109985
+   },
+   {
+    "serial": "E2N50X0046",
+    "acs_registro_s": 0.3175547122955322,
+    "zabbix_host_s": 4.727004528045654,
+    "primeiro_dado_s": 16.49466896057129
+   },
+   {
+    "serial": "E2N50X0047",
+    "acs_registro_s": 1.5075223445892334,
+    "zabbix_host_s": 6.9400036334991455,
+    "primeiro_dado_s": 16.494942903518677
+   },
+   {
+    "serial": "E2N50X0048",
+    "acs_registro_s": 1.508490800857544,
+    "zabbix_host_s": 7.058611869812012,
+    "primeiro_dado_s": 16.49492621421814
+   },
+   {
+    "serial": "E2N50X0049",
+    "acs_registro_s": 2.4384355545043945,
+    "zabbix_host_s": 9.039470195770264,
+    "primeiro_dado_s": 16.495127201080322
+   },
+   {
+    "serial": "E2N50X0050",
+    "acs_registro_s": 1.3643946647644043,
+    "zabbix_host_s": 6.584294319152832,
+    "primeiro_dado_s": 16.494764804840088
+   }
+  ],
+  "docker_stats": {
+   "fwa-grafana-1": {
+    "cpu": "0.28%",
+    "mem": "140.2MiB / 15.46GiB"
+   },
+   "fwa-renderer-1": {
+    "cpu": "0.00%",
+    "mem": "13.29MiB / 15.46GiB"
+   },
+   "fwa-fwa-monitor-1": {
+    "cpu": "0.00%",
+    "mem": "8.441MiB / 15.46GiB"
+   },
+   "fwa-zabbix-server-1": {
+    "cpu": "0.21%",
+    "mem": "28.54MiB / 15.46GiB"
+   },
+   "fwa-zabbix-web-1": {
+    "cpu": "0.00%",
+    "mem": "29.9MiB / 15.46GiB"
+   },
+   "fwa-postgres-1": {
+    "cpu": "0.01%",
+    "mem": "91.58MiB / 15.46GiB"
+   },
+   "fwa-fwa-sim-1": {
+    "cpu": "0.00%",
+    "mem": "11.63MiB / 15.46GiB"
+   },
+   "fwa-genieacs-cwmp-1": {
+    "cpu": "0.00%",
+    "mem": "557.4MiB / 15.46GiB"
+   },
+   "fwa-genieacs-nbi-1": {
+    "cpu": "0.00%",
+    "mem": "281.9MiB / 15.46GiB"
+   },
+   "fwa-genieacs-ui-1": {
+    "cpu": "0.00%",
+    "mem": "206.2MiB / 15.46GiB"
+   },
+   "fwa-mongo-1": {
+    "cpu": "0.87%",
+    "mem": "88.22MiB / 15.46GiB"
+   }
+  }
+ },
+ {
+  "n_novos": 100,
+  "kits_total": 170,
+  "intervalo_s": 60,
+  "kits": [
+   {
+    "serial": "E2N100X0001",
+    "acs_registro_s": 2.0839827060699463,
+    "zabbix_host_s": 11.352330923080444,
+    "primeiro_dado_s": 22.991707801818848
+   },
+   {
+    "serial": "E2N100X0002",
+    "acs_registro_s": 0.739943265914917,
+    "zabbix_host_s": 4.499309778213501,
+    "primeiro_dado_s": 22.990978717803955
+   },
+   {
+    "serial": "E2N100X0003",
+    "acs_registro_s": 0.20090961456298828,
+    "zabbix_host_s": 2.7944653034210205,
+    "primeiro_dado_s": 22.990692615509033
+   },
+   {
+    "serial": "E2N100X0004",
+    "acs_registro_s": 0.6408789157867432,
+    "zabbix_host_s": 3.7128279209136963,
+    "primeiro_dado_s": 22.990806102752686
+   },
+   {
+    "serial": "E2N100X0005",
+    "acs_registro_s": 1.3728375434875488,
+    "zabbix_host_s": 7.31286096572876,
+    "primeiro_dado_s": 22.991246461868286
+   },
+   {
+    "serial": "E2N100X0006",
+    "acs_registro_s": 1.6688017845153809,
+    "zabbix_host_s": 7.753076553344727,
+    "primeiro_dado_s": 22.991270303726196
+   },
+   {
+    "serial": "E2N100X0007",
+    "acs_registro_s": 2.495772361755371,
+    "zabbix_host_s": 13.172065258026123,
+    "primeiro_dado_s": 22.99181342124939
+   },
+   {
+    "serial": "E2N100X0008",
+    "acs_registro_s": 1.092745304107666,
+    "zabbix_host_s": 6.186084985733032,
+    "primeiro_dado_s": 22.991008281707764
+   },
+   {
+    "serial": "E2N100X0009",
+    "acs_registro_s": 2.3564846515655518,
+    "zabbix_host_s": 12.599687099456787,
+    "primeiro_dado_s": 22.99138879776001
+   },
+   {
+    "serial": "E2N100X0010",
+    "acs_registro_s": 0.6914434432983398,
+    "zabbix_host_s": 3.933079719543457,
+    "primeiro_dado_s": 22.990402460098267
+   },
+   {
+    "serial": "E2N100X0011",
+    "acs_registro_s": 1.9664015769958496,
+    "zabbix_host_s": 10.889766216278076,
+    "primeiro_dado_s": 22.991065740585327
+   },
+   {
+    "serial": "E2N100X0012",
+    "acs_registro_s": 2.450364828109741,
+    "zabbix_host_s": 13.05340027809143,
+    "primeiro_dado_s": 22.99138379096985
+   },
+   {
+    "serial": "E2N100X0013",
+    "acs_registro_s": 1.289330244064331,
+    "zabbix_host_s": 6.628647565841675,
+    "primeiro_dado_s": 22.990652799606323
+   },
+   {
+    "serial": "E2N100X0014",
+    "acs_registro_s": 1.079296350479126,
+    "zabbix_host_s": 6.076203107833862,
+    "primeiro_dado_s": 22.990543842315674
+   },
+   {
+    "serial": "E2N100X0015",
+    "acs_registro_s": 0.018262863159179688,
+    "zabbix_host_s": 2.01224946975708,
+    "primeiro_dado_s": 22.989955186843872
+   },
+   {
+    "serial": "E2N100X0016",
+    "acs_registro_s": 2.3912248611450195,
+    "zabbix_host_s": 12.710337162017822,
+    "primeiro_dado_s": 22.99114418029785
+   },
+   {
+    "serial": "E2N100X0017",
+    "acs_registro_s": 1.3041911125183105,
+    "zabbix_host_s": 6.741938352584839,
+    "primeiro_dado_s": 22.99052906036377
+   },
+   {
+    "serial": "E2N100X0018",
+    "acs_registro_s": 1.8751442432403564,
+    "zabbix_host_s": 10.316202402114868,
+    "primeiro_dado_s": 22.99073553085327
+   },
+   {
+    "serial": "E2N100X0019",
+    "acs_registro_s": 0.9241135120391846,
+    "zabbix_host_s": 5.505465984344482,
+    "primeiro_dado_s": 22.990288496017456
+   },
+   {
+    "serial": "E2N100X0020",
+    "acs_registro_s": 2.543083667755127,
+    "zabbix_host_s": 13.507420301437378,
+    "primeiro_dado_s": 22.991172075271606
+   },
+   {
+    "serial": "E2N100X0021",
+    "acs_registro_s": 2.6720521450042725,
+    "zabbix_host_s": 13.961886644363403,
+    "primeiro_dado_s": 22.991202116012573
+   },
+   {
+    "serial": "E2N100X0022",
+    "acs_registro_s": 1.9530210494995117,
+    "zabbix_host_s": 10.662523031234741,
+    "primeiro_dado_s": 22.990655422210693
+   },
+   {
+    "serial": "E2N100X0023",
+    "acs_registro_s": 0.8819530010223389,
+    "zabbix_host_s": 5.283791780471802,
+    "primeiro_dado_s": 22.99009919166565
+   },
+   {
+    "serial": "E2N100X0024",
+    "acs_registro_s": 1.0658819675445557,
+    "zabbix_host_s": 5.840495824813843,
+    "primeiro_dado_s": 22.990100145339966
+   },
+   {
+    "serial": "E2N100X0025",
+    "acs_registro_s": 2.2378480434417725,
+    "zabbix_host_s": 12.266813516616821,
+    "primeiro_dado_s": 22.990707397460938
+   },
+   {
+    "serial": "E2N100X0026",
+    "acs_registro_s": 1.3038158416748047,
+    "zabbix_host_s": 6.8513007164001465,
+    "primeiro_dado_s": 22.99016833305359
+   },
+   {
+    "serial": "E2N100X0027",
+    "acs_registro_s": 2.227776527404785,
+    "zabbix_host_s": 12.155670404434204,
+    "primeiro_dado_s": 22.990620374679565
+   },
+   {
+    "serial": "E2N100X0028",
+    "acs_registro_s": 2.9617459774017334,
+    "zabbix_host_s": 14.995494365692139,
+    "primeiro_dado_s": 22.99103832244873
+   },
+   {
+    "serial": "E2N100X0029",
+    "acs_registro_s": 1.4047164916992188,
+    "zabbix_host_s": 7.642479181289673,
+    "primeiro_dado_s": 22.990169763565063
+   },
+   {
+    "serial": "E2N100X0030",
+    "acs_registro_s": 0.6266858577728271,
+    "zabbix_host_s": 3.598602056503296,
+    "primeiro_dado_s": 22.989598274230957
+   },
+   {
+    "serial": "E2N100X0031",
+    "acs_registro_s": 0.568657398223877,
+    "zabbix_host_s": 3.483348846435547,
+    "primeiro_dado_s": 22.989555597305298
+   },
+   {
+    "serial": "E2N100X0032",
+    "acs_registro_s": 0.9696254730224609,
+    "zabbix_host_s": 5.729021787643433,
+    "primeiro_dado_s": 22.989829778671265
+   },
+   {
+    "serial": "E2N100X0033",
+    "acs_registro_s": 2.05959153175354,
+    "zabbix_host_s": 11.238296270370483,
+    "primeiro_dado_s": 22.99030113220215
+   },
+   {
+    "serial": "E2N100X0034",
+    "acs_registro_s": 0.7975602149963379,
+    "zabbix_host_s": 4.720028877258301,
+    "primeiro_dado_s": 22.989624738693237
+   },
+   {
+    "serial": "E2N100X0035",
+    "acs_registro_s": 1.9525279998779297,
+    "zabbix_host_s": 10.774682998657227,
+    "primeiro_dado_s": 22.990177631378174
+   },
+   {
+    "serial": "E2N100X0036",
+    "acs_registro_s": 2.137497663497925,
+    "zabbix_host_s": 11.463680505752563,
+    "primeiro_dado_s": 22.990241050720215
+   },
+   {
+    "serial": "E2N100X0037",
+    "acs_registro_s": 1.1754438877105713,
+    "zabbix_host_s": 6.407420873641968,
+    "primeiro_dado_s": 22.98973512649536
+   },
+   {
+    "serial": "E2N100X0038",
+    "acs_registro_s": 0.2114107608795166,
+    "zabbix_host_s": 2.911756753921509,
+    "primeiro_dado_s": 22.989208698272705
+   },
+   {
+    "serial": "E2N100X0039",
+    "acs_registro_s": 2.7743771076202393,
+    "zabbix_host_s": 14.19164752960205,
+    "primeiro_dado_s": 22.990557432174683
+   },
+   {
+    "serial": "E2N100X0040",
+    "acs_registro_s": 2.3893444538116455,
+    "zabbix_host_s": 12.820281505584717,
+    "primeiro_dado_s": 22.990312099456787
+   },
+   {
+    "serial": "E2N100X0041",
+    "acs_registro_s": 0.5453150272369385,
+    "zabbix_host_s": 3.3722803592681885,
+    "primeiro_dado_s": 22.989196300506592
+   },
+   {
+    "serial": "E2N100X0042",
+    "acs_registro_s": 1.3962862491607666,
+    "zabbix_host_s": 7.422340393066406,
+    "primeiro_dado_s": 22.989710330963135
+   },
+   {
+    "serial": "E2N100X0043",
+    "acs_registro_s": 2.3362579345703125,
+    "zabbix_host_s": 12.488186359405518,
+    "primeiro_dado_s": 22.99014687538147
+   },
+   {
+    "serial": "E2N100X0044",
+    "acs_registro_s": 2.166224956512451,
+    "zabbix_host_s": 11.799803018569946,
+    "primeiro_dado_s": 22.990014791488647
+   },
+   {
+    "serial": "E2N100X0045",
+    "acs_registro_s": 0.8331592082977295,
+    "zabbix_host_s": 5.061732053756714,
+    "primeiro_dado_s": 22.989274978637695
+   },
+   {
+    "serial": "E2N100X0046",
+    "acs_registro_s": 0.9641218185424805,
+    "zabbix_host_s": 5.614993095397949,
+    "primeiro_dado_s": 22.989312410354614
+   },
+   {
+    "serial": "E2N100X0047",
+    "acs_registro_s": 0.6680905818939209,
+    "zabbix_host_s": 3.820661783218384,
+    "primeiro_dado_s": 22.989035844802856
+   },
+   {
+    "serial": "E2N100X0048",
+    "acs_registro_s": 0.7230432033538818,
+    "zabbix_host_s": 4.385737419128418,
+    "primeiro_dado_s": 22.989063501358032
+   },
+   {
+    "serial": "E2N100X0049",
+    "acs_registro_s": 2.5340054035186768,
+    "zabbix_host_s": 13.394269227981567,
+    "primeiro_dado_s": 22.990078687667847
+   },
+   {
+    "serial": "E2N100X0050",
+    "acs_registro_s": 0.8049733638763428,
+    "zabbix_host_s": 4.830125570297241,
+    "primeiro_dado_s": 22.98905611038208
+   },
+   {
+    "serial": "E2N100X0051",
+    "acs_registro_s": 2.4199142456054688,
+    "zabbix_host_s": 12.934313297271729,
+    "primeiro_dado_s": 22.98990821838379
+   },
+   {
+    "serial": "E2N100X0052",
+    "acs_registro_s": 0.2628822326660156,
+    "zabbix_host_s": 3.1520655155181885,
+    "primeiro_dado_s": 22.98871946334839
+   },
+   {
+    "serial": "E2N100X0053",
+    "acs_registro_s": 0.8978281021118164,
+    "zabbix_host_s": 5.39186692237854,
+    "primeiro_dado_s": 22.98898935317993
+   },
+   {
+    "serial": "E2N100X0054",
+    "acs_registro_s": 1.3997702598571777,
+    "zabbix_host_s": 7.533452033996582,
+    "primeiro_dado_s": 22.989208936691284
+   },
+   {
+    "serial": "E2N100X0055",
+    "acs_registro_s": 1.6797101497650146,
+    "zabbix_host_s": 7.860094308853149,
+    "primeiro_dado_s": 22.98919367790222
+   },
+   {
+    "serial": "E2N100X0056",
+    "acs_registro_s": 0.18866634368896484,
+    "zabbix_host_s": 2.6768059730529785,
+    "primeiro_dado_s": 22.98843502998352
+   },
+   {
+    "serial": "E2N100X0057",
+    "acs_registro_s": 0.09759950637817383,
+    "zabbix_host_s": 2.2870099544525146,
+    "primeiro_dado_s": 22.988322973251343
+   },
+   {
+    "serial": "E2N100X0058",
+    "acs_registro_s": 0.2765679359436035,
+    "zabbix_host_s": 3.2628188133239746,
+    "primeiro_dado_s": 22.988425731658936
+   },
+   {
+    "serial": "E2N100X0059",
+    "acs_registro_s": 1.889540672302246,
+    "zabbix_host_s": 10.428944110870361,
+    "primeiro_dado_s": 22.989147186279297
+   },
+   {
+    "serial": "E2N100X0060",
+    "acs_registro_s": 0.769507646560669,
+    "zabbix_host_s": 4.607231855392456,
+    "primeiro_dado_s": 22.988557815551758
+   },
+   {
+    "serial": "E2N100X0061",
+    "acs_registro_s": 0.8114535808563232,
+    "zabbix_host_s": 4.942445993423462,
+    "primeiro_dado_s": 22.988553762435913
+   },
+   {
+    "serial": "E2N100X0062",
+    "acs_registro_s": 0.835421085357666,
+    "zabbix_host_s": 5.172279357910156,
+    "primeiro_dado_s": 22.988551378250122
+   },
+   {
+    "serial": "E2N100X0063",
+    "acs_registro_s": 1.100393533706665,
+    "zabbix_host_s": 6.294996023178101,
+    "primeiro_dado_s": 22.988670349121094
+   },
+   {
+    "serial": "E2N100X0064",
+    "acs_registro_s": 2.8103463649749756,
+    "zabbix_host_s": 14.310192346572876,
+    "primeiro_dado_s": 22.98954200744629
+   },
+   {
+    "serial": "E2N100X0065",
+    "acs_registro_s": 0.040290117263793945,
+    "zabbix_host_s": 2.1534268856048584,
+    "primeiro_dado_s": 22.987999200820923
+   },
+   {
+    "serial": "E2N100X0066",
+    "acs_registro_s": 2.494253635406494,
+    "zabbix_host_s": 13.280881404876709,
+    "primeiro_dado_s": 22.98931097984314
+   },
+   {
+    "serial": "E2N100X0067",
+    "acs_registro_s": 0.7002096176147461,
+    "zabbix_host_s": 4.161610841751099,
+    "primeiro_dado_s": 22.988199710845947
+   },
+   {
+    "serial": "E2N100X0068",
+    "acs_registro_s": 1.312169075012207,
+    "zabbix_host_s": 6.965400218963623,
+    "primeiro_dado_s": 22.9885356426239
+   },
+   {
+    "serial": "E2N100X0069",
+    "acs_registro_s": 1.719139575958252,
+    "zabbix_host_s": 7.972086191177368,
+    "primeiro_dado_s": 22.988638639450073
+   },
+   {
+    "serial": "E2N100X0070",
+    "acs_registro_s": 1.758108139038086,
+    "zabbix_host_s": 8.200351238250732,
+    "primeiro_dado_s": 22.988641262054443
+   },
+   {
+    "serial": "E2N100X0071",
+    "acs_registro_s": 2.1660399436950684,
+    "zabbix_host_s": 11.913701057434082,
+    "primeiro_dado_s": 22.98884391784668
+   },
+   {
+    "serial": "E2N100X0072",
+    "acs_registro_s": 1.3590075969696045,
+    "zabbix_host_s": 7.090051174163818,
+    "primeiro_dado_s": 22.98838782310486
+   },
+   {
+    "serial": "E2N100X0073",
+    "acs_registro_s": 1.361973524093628,
+    "zabbix_host_s": 7.201636791229248,
+    "primeiro_dado_s": 22.988368272781372
+   },
+   {
+    "serial": "E2N100X0074",
+    "acs_registro_s": 2.5469257831573486,
+    "zabbix_host_s": 13.615914583206177,
+    "primeiro_dado_s": 22.989030122756958
+   },
+   {
+    "serial": "E2N100X0075",
+    "acs_registro_s": 1.800896406173706,
+    "zabbix_host_s": 8.311866521835327,
+    "primeiro_dado_s": 22.988444805145264
+   },
+   {
+    "serial": "E2N100X0076",
+    "acs_registro_s": 2.9008636474609375,
+    "zabbix_host_s": 14.65089464187622,
+    "primeiro_dado_s": 22.989104509353638
+   },
+   {
+    "serial": "E2N100X0077",
+    "acs_registro_s": 1.8728084564208984,
+    "zabbix_host_s": 10.201085090637207,
+    "primeiro_dado_s": 22.988385915756226
+   },
+   {
+    "serial": "E2N100X0078",
+    "acs_registro_s": 2.5927796363830566,
+    "zabbix_host_s": 13.731639862060547,
+    "primeiro_dado_s": 22.988898515701294
+   },
+   {
+    "serial": "E2N100X0079",
+    "acs_registro_s": 0.6999516487121582,
+    "zabbix_host_s": 4.272061586380005,
+    "primeiro_dado_s": 22.98695659637451
+   },
+   {
+    "serial": "E2N100X0080",
+    "acs_registro_s": 2.1839077472686768,
+    "zabbix_host_s": 12.036158561706543,
+    "primeiro_dado_s": 22.98773741722107
+   },
+   {
+    "serial": "E2N100X0081",
+    "acs_registro_s": 2.7188589572906494,
+    "zabbix_host_s": 14.07949686050415,
+    "primeiro_dado_s": 22.98802399635315
+   },
+   {
+    "serial": "E2N100X0082",
+    "acs_registro_s": 0.2568237781524658,
+    "zabbix_host_s": 3.0313918590545654,
+    "primeiro_dado_s": 22.9866464138031
+   },
+   {
+    "serial": "E2N100X0083",
+    "acs_registro_s": 1.0707623958587646,
+    "zabbix_host_s": 5.9489805698394775,
+    "primeiro_dado_s": 22.986995458602905
+   },
+   {
+    "serial": "E2N100X0084",
+    "acs_registro_s": 0.1617269515991211,
+    "zabbix_host_s": 2.5424296855926514,
+    "primeiro_dado_s": 22.986480474472046
+   },
+   {
+    "serial": "E2N100X0085",
+    "acs_registro_s": 2.02569317817688,
+    "zabbix_host_s": 11.00482439994812,
+    "primeiro_dado_s": 22.987371921539307
+   },
+   {
+    "serial": "E2N100X0086",
+    "acs_registro_s": 2.056643486022949,
+    "zabbix_host_s": 11.122818946838379,
+    "primeiro_dado_s": 22.987337589263916
+   },
+   {
+    "serial": "E2N100X0087",
+    "acs_registro_s": 0.14861345291137695,
+    "zabbix_host_s": 2.4109325408935547,
+    "primeiro_dado_s": 22.986352682113647
+   },
+   {
+    "serial": "E2N100X0088",
+    "acs_registro_s": 2.899580478668213,
+    "zabbix_host_s": 14.538418054580688,
+    "primeiro_dado_s": 22.98780608177185
+   },
+   {
+    "serial": "E2N100X0089",
+    "acs_registro_s": 2.1525306701660156,
+    "zabbix_host_s": 11.685222148895264,
+    "primeiro_dado_s": 22.987305641174316
+   },
+   {
+    "serial": "E2N100X0090",
+    "acs_registro_s": 1.722498893737793,
+    "zabbix_host_s": 8.088250398635864,
+    "primeiro_dado_s": 22.98701548576355
+   },
+   {
+    "serial": "E2N100X0091",
+    "acs_registro_s": 2.3114659786224365,
+    "zabbix_host_s": 12.372333765029907,
+    "primeiro_dado_s": 22.987340450286865
+   },
+   {
+    "serial": "E2N100X0092",
+    "acs_registro_s": 2.854408025741577,
+    "zabbix_host_s": 14.424054622650146,
+    "primeiro_dado_s": 22.98761820793152
+   },
+   {
+    "serial": "E2N100X0093",
+    "acs_registro_s": 0.6943776607513428,
+    "zabbix_host_s": 4.0450029373168945,
+    "primeiro_dado_s": 22.98635172843933
+   },
+   {
+    "serial": "E2N100X0094",
+    "acs_registro_s": 2.1533448696136475,
+    "zabbix_host_s": 11.57205080986023,
+    "primeiro_dado_s": 22.987104892730713
+   },
+   {
+    "serial": "E2N100X0095",
+    "acs_registro_s": 1.837312936782837,
+    "zabbix_host_s": 8.419377088546753,
+    "primeiro_dado_s": 22.986875295639038
+   },
+   {
+    "serial": "E2N100X0096",
+    "acs_registro_s": 2.9462592601776123,
+    "zabbix_host_s": 14.874861240386963,
+    "primeiro_dado_s": 22.987536430358887
+   },
+   {
+    "serial": "E2N100X0097",
+    "acs_registro_s": 2.6572322845458984,
+    "zabbix_host_s": 13.843513250350952,
+    "primeiro_dado_s": 22.987366676330566
+   },
+   {
+    "serial": "E2N100X0098",
+    "acs_registro_s": 2.9061777591705322,
+    "zabbix_host_s": 14.76052737236023,
+    "primeiro_dado_s": 22.98743772506714
+   },
+   {
+    "serial": "E2N100X0099",
+    "acs_registro_s": 1.1941192150115967,
+    "zabbix_host_s": 6.514972448348999,
+    "primeiro_dado_s": 22.98642635345459
+   },
+   {
+    "serial": "E2N100X0100",
+    "acs_registro_s": 1.9200870990753174,
+    "zabbix_host_s": 10.542270183563232,
+    "primeiro_dado_s": 22.986708164215088
+   }
+  ],
+  "docker_stats": {
+   "fwa-grafana-1": {
+    "cpu": "0.29%",
+    "mem": "140.2MiB / 15.46GiB"
+   },
+   "fwa-renderer-1": {
+    "cpu": "0.00%",
+    "mem": "13.18MiB / 15.46GiB"
+   },
+   "fwa-fwa-monitor-1": {
+    "cpu": "0.00%",
+    "mem": "9.16MiB / 15.46GiB"
+   },
+   "fwa-zabbix-server-1": {
+    "cpu": "0.19%",
+    "mem": "30.22MiB / 15.46GiB"
+   },
+   "fwa-zabbix-web-1": {
+    "cpu": "0.00%",
+    "mem": "29.89MiB / 15.46GiB"
+   },
+   "fwa-postgres-1": {
+    "cpu": "0.06%",
+    "mem": "92.5MiB / 15.46GiB"
+   },
+   "fwa-fwa-sim-1": {
+    "cpu": "0.00%",
+    "mem": "12.72MiB / 15.46GiB"
+   },
+   "fwa-genieacs-cwmp-1": {
+    "cpu": "0.00%",
+    "mem": "650.8MiB / 15.46GiB"
+   },
+   "fwa-genieacs-nbi-1": {
+    "cpu": "0.00%",
+    "mem": "293MiB / 15.46GiB"
+   },
+   "fwa-genieacs-ui-1": {
+    "cpu": "0.00%",
+    "mem": "206.6MiB / 15.46GiB"
+   },
+   "fwa-mongo-1": {
+    "cpu": "0.46%",
+    "mem": "87.75MiB / 15.46GiB"
+   }
+  }
+ }
+]

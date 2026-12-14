@@ -1,0 +1,18 @@
+== intervalo 30 s (sem informe após 75 s): estabilizando 60 s
+  rodada 1: desligamento: [99, 76, 65]; sinal_fraco: [25, 1, 26]; nova_sessao_pdu: [31, 20, 25]
+  rodada 2: desligamento: [83, 51, 103]; sinal_fraco: [17, 11, 6]; nova_sessao_pdu: [4, 31, 25]
+  rodada 3: desligamento: [95, 88, 59]; sinal_fraco: [29, 2, 14]; nova_sessao_pdu: [2, 20, 24]
+  rodada 4: desligamento: [99, 79, 77]; sinal_fraco: [14, 2, 27]; nova_sessao_pdu: [21, 30, 13]
+  rodada 5: desligamento: [75, 82, 88]; sinal_fraco: [9, 18, 18]; nova_sessao_pdu: [16, 30, 29]
+== intervalo 60 s (sem informe após 150 s): estabilizando 120 s
+  rodada 1: desligamento: [130, 135, 140]; sinal_fraco: [50, 62, 33]; nova_sessao_pdu: [17, 18, 21]
+  rodada 2: desligamento: [119, 121, 148]; sinal_fraco: [39, 27, 43]; nova_sessao_pdu: [27, 58, 13]
+  rodada 3: desligamento: [122, 139, 111]; sinal_fraco: [5, 12, 24]; nova_sessao_pdu: [33, 14, 7]
+  rodada 4: desligamento: [166, 136, 100]; sinal_fraco: [35, 17, 24]; nova_sessao_pdu: [17, 54, 31]
+  rodada 5: desligamento: [129, 121, 101]; sinal_fraco: [42, 15, 42]; nova_sessao_pdu: [16, 49, 4]
+== intervalo 120 s (sem informe após 300 s): estabilizando 240 s
+  rodada 1: desligamento: [266, 278, 276]; sinal_fraco: [12, 58, 95]; nova_sessao_pdu: [117, 70, 96]
+  rodada 2: desligamento: [316, 228, 217]; sinal_fraco: [41, 98, 118]; nova_sessao_pdu: [51, 116, 52]
+  rodada 3: desligamento: [251, 287, 314]; sinal_fraco: [88, 7, 41]; nova_sessao_pdu: [35, 15, 75]
+  rodada 4: desligamento: [243, 252, 202]; sinal_fraco: [120, 66, 56]; nova_sessao_pdu: [120, 83, 34]
+  rodada 5: desligamento: [280, 272, 206]; sinal_fraco: [5, 92, 46]; nova_sessao_pdu: [86, 96, 61]

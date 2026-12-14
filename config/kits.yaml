@@ -1,0 +1,40 @@
+# Inventário de kits FWA usado pelo simulador e pelo serviço de monitoramento.
+# Os três primeiros kits reproduzem os valores de rádio medidos pela CPE no
+# teste de campo de 26/09/2026 (Tabela 2 do artigo). Os demais são kits
+# adicionais para os testes de escala, com valores dentro da mesma faixa.
+
+defaults:
+  manufacturer: TCC-SIM
+  oui: "000000"
+  product_class: FWA-5G-SIM
+  inform_interval: 60        # segundos (Device.ManagementServer.PeriodicInformInterval)
+  rsrp_jitter_db: 2          # variação aleatória máxima (±dB) entre informes
+  access_technology: NR
+  network: Unifique
+
+kits:
+  - id: KIT-01
+    serial: SIMFWA0001
+    team: Defesa Civil - Posto de comando
+    location: P1 - Parque Henry Paul
+    rsrp: -64
+    rsrq: -11
+  - id: KIT-02
+    serial: SIMFWA0002
+    team: Corpo de Bombeiros - Frente norte
+    location: P2 - Capitais
+    rsrp: -79
+    rsrq: -13
+  - id: KIT-03
+    serial: SIMFWA0003
+    team: Defesa Civil - Abrigo sul
+    location: P3 - Rua Amazonas
+    rsrp: -81
+    rsrq: -14
+  - {id: KIT-04, serial: SIMFWA0004, team: Equipe 4, location: Simulado, rsrp: -72, rsrq: -12}
+  - {id: KIT-05, serial: SIMFWA0005, team: Equipe 5, location: Simulado, rsrp: -85, rsrq: -13}
+  - {id: KIT-06, serial: SIMFWA0006, team: Equipe 6, location: Simulado, rsrp: -90, rsrq: -14}
+  - {id: KIT-07, serial: SIMFWA0007, team: Equipe 7, location: Simulado, rsrp: -68, rsrq: -11}
+  - {id: KIT-08, serial: SIMFWA0008, team: Equipe 8, location: Simulado, rsrp: -77, rsrq: -12}
+  - {id: KIT-09, serial: SIMFWA0009, team: Equipe 9, location: Simulado, rsrp: -83, rsrq: -13}
+  - {id: KIT-10, serial: SIMFWA0010, team: Equipe 10, location: Simulado, rsrp: -88, rsrq: -14}

@@ -1,0 +1,11 @@
+# Ambiente Python local e caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Código de terceiros clonado só para consulta (disponível em github.com/genieacs/genieacs-sim)
+vendor/
+
+# Log de execução gerado pelo fwa-monitor (cresce continuamente)
+resultados/monitor.jsonl

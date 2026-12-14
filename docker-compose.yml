@@ -1,0 +1,135 @@
+# Ambiente local do protótipo de central de monitoramento de kits FWA 5G.
+# Todos os serviços rodam na máquina local; nenhuma porta é exposta além de 127.0.0.1.
+name: fwa
+
+x-genieacs: &genieacs
+  build: ./genieacs
+  image: fwa-genieacs:1.2.16
+  restart: unless-stopped
+  depends_on: [mongo]
+  environment: &genieacs-env
+    GENIEACS_MONGODB_CONNECTION_URL: mongodb://mongo/genieacs
+    GENIEACS_UI_JWT_SECRET: tcc-fwa-local-secret
+    GENIEACS_EXT_DIR: /opt/genieacs/ext
+  volumes:
+    - ./genieacs/ext:/opt/genieacs/ext:ro
+
+services:
+  mongo:
+    image: mongo:8.0.38
+    restart: unless-stopped
+    volumes: [mongo-data:/data/db]
+
+  genieacs-cwmp:
+    <<: *genieacs
+    command: genieacs-cwmp
+    ports: ["127.0.0.1:7547:7547"]
+
+  genieacs-nbi:
+    <<: *genieacs
+    command: genieacs-nbi
+    ports: ["127.0.0.1:7557:7557"]
+
+  genieacs-ui:
+    <<: *genieacs
+    command: genieacs-ui
+    ports: ["127.0.0.1:3000:3000"]
+
+  postgres:
+    image: postgres:17.11-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: zabbix
+      POSTGRES_PASSWORD: zabbix
+      POSTGRES_DB: zabbix
+    volumes: [pg-data:/var/lib/postgresql/data]
+
+  zabbix-server:
+    image: zabbix/zabbix-server-pgsql:alpine-7.0.32
+    restart: unless-stopped
+    depends_on: [postgres]
+    environment:
+      DB_SERVER_HOST: postgres
+      POSTGRES_USER: zabbix
+      POSTGRES_PASSWORD: zabbix
+      POSTGRES_DB: zabbix
+      ZBX_STARTTRAPPERS: 5
+      ZBX_CACHEUPDATEFREQUENCY: 10
+    ports: ["127.0.0.1:10051:10051"]
+
+  zabbix-web:
+    image: zabbix/zabbix-web-nginx-pgsql:alpine-7.0.32
+    restart: unless-stopped
+    depends_on: [postgres, zabbix-server]
+    environment:
+      DB_SERVER_HOST: postgres
+      POSTGRES_USER: zabbix
+      POSTGRES_PASSWORD: zabbix
+      POSTGRES_DB: zabbix
+      ZBX_SERVER_HOST: zabbix-server
+      PHP_TZ: America/Sao_Paulo
+    ports: ["127.0.0.1:8081:8080"]
+
+  grafana:
+    image: grafana/grafana:12.4.15
+    restart: unless-stopped
+    depends_on: [zabbix-web]
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: admin
+      GF_PLUGINS_PREINSTALL_SYNC: alexanderzobnin-zabbix-app@6.10.2
+      GF_AUTH_ANONYMOUS_ENABLED: "true"
+      GF_AUTH_ANONYMOUS_ORG_ROLE: Viewer
+      GF_RENDERING_SERVER_URL: http://renderer:8081/render
+      GF_RENDERING_CALLBACK_URL: http://grafana:3000/
+    volumes:
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./grafana/dashboards:/var/lib/grafana/dashboards:ro
+      - grafana-data:/var/lib/grafana   # mantém o plugin do Zabbix (funciona sem internet)
+    ports: ["127.0.0.1:3001:3000"]
+
+  # Renderizador de imagens do Grafana (usado apenas para gerar as figuras do artigo)
+  renderer:
+    image: grafana/grafana-image-renderer:v5.12.10
+    restart: unless-stopped
+
+  # Simulador de kits FWA (CPEs TR-069) desenvolvido neste trabalho
+  fwa-sim:
+    build: ./fwa_sim
+    image: fwa-sim:1.0
+    restart: unless-stopped
+    depends_on: [genieacs-cwmp]
+    environment:
+      ACS_URL: http://genieacs-cwmp:7547/
+      CR_HOST: fwa-sim
+      KITS_FILE: /app/kits.yaml
+    volumes:
+      - ./config/kits.yaml:/app/kits.yaml:ro
+    ports: ["127.0.0.1:8090:8090"]
+
+  # Serviço de monitoramento (GenieACS -> Zabbix) desenvolvido neste trabalho
+  fwa-monitor:
+    build:
+      context: .
+      dockerfile: fwa_monitor/Dockerfile
+    image: fwa-monitor:1.0
+    restart: unless-stopped
+    depends_on: [genieacs-nbi, zabbix-web]
+    environment:
+      NBI_URL: http://genieacs-nbi:7557
+      ZABBIX_API: http://zabbix-web:8080/api_jsonrpc.php
+      ZABBIX_SERVER: zabbix-server
+      ZABBIX_USER: Admin
+      ZABBIX_PASSWORD: zabbix
+      POLL_SECONDS: "5"
+      INFORM_INTERVAL: ${INFORM_INTERVAL:-60}
+      NODATA_FACTOR: ${NODATA_FACTOR:-2.5}
+      KITS_FILE: /app/kits.yaml
+      EVENT_LOG: /data/monitor.jsonl
+    volumes:
+      - ./config/kits.yaml:/app/kits.yaml:ro
+      - ./resultados:/data
+
+volumes:
+  mongo-data:
+  pg-data:
+  grafana-data:
